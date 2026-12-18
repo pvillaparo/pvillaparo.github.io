@@ -41,7 +41,7 @@ share_image_alt: "Rimay: llama dorada sobre fondo rojo oscuro y marrón, con el 
     <article class="rimay-feature">
       <span class="rimay-feature-number">02</span>
       <h3>Explora las palabras</h3>
-      <p>Un taller con 38 verbos en tres tiempos, 28 palabras para practicar posesión y 53 ejemplos de sufijos, con sus fuentes y explicaciones.</p>
+      <p>Practica 38 verbos en tres tiempos y la posesión con 28 palabras. Las 151 fichas de sufijos incluyen explicaciones, fuentes y retos de escritura y significado.</p>
     </article>
     <article class="rimay-feature">
       <span class="rimay-feature-number">03</span>
